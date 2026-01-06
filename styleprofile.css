@@ -1,0 +1,102 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, #86fde8, transparent 40%),
+    radial-gradient(circle at 80% 30%, #fbc2eb, transparent 45%),
+    linear-gradient(120deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* CONTAINER */
+.profile-container {
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  font-size: 34px;
+  color: #ffffff;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+/* BUBBLE WRAPPER */
+.bubble-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+
+/* BUBBLE CARD */
+.bubble {
+  width: 280px;
+  min-height: 200px;
+  background: rgba(255, 118, 225, 0.503);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255, 118, 225, 0.503);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+
+/* HOVER EFFECT */
+.bubble:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 35px 65px rgba(0,0,0,0.45);
+}
+
+/* BUBBLE TITLE */
+.bubble h2 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+/* CONTENT */
+.bubble h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #383737;
+}
+
+.bubble p,
+.bubble li {
+  font-size: 14px;
+  color: #383737;
+  line-height: 1.6;
+}
+
+.bubble ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .title {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,255 @@
+/* Mengatur font utama agar terlihat modern */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Menambahkan padding pada body agar konten tidak tertutup navbar fixed */
+body {
+    padding-top: 70px;
+}
+
+/* Styling Navbar */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Hero Section dengan Background Gradient/Gambar */
+.hero {
+    /* Kamu bisa mengganti linear-gradient dengan url('nama-gambar.jpg') */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=1352&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 80vh; /* Tinggi hero section 80% layar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    background: rgba(255, 255, 255, 0.2);
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+}
+
+/* Animasi sederhana saat hover menu navbar */
+.nav-link {
+    position: relative;
+    margin: 0 5px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #0d6efd;
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+}
+/* Styling khusus halaman Profile */
+.card {
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-img-placeholder img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* List Pendidikan ala Timeline */
+.timeline {
+    list-style-type: none;
+    position: relative;
+    padding-left: 20px;
+}
+
+.timeline:before {
+    content: ' ';
+    background: #dee2e6;
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    width: 2px;
+    height: 100%;
+    z-index: 400;
+}
+
+.timeline li {
+    margin: 20px 0;
+    padding-left: 20px;
+}
+
+.timeline li:before {
+    content: ' ';
+    background: #0d6efd;
+    display: inline-block;
+    position: absolute;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    left: -9px;
+    width: 20px;
+    height: 20px;
+    z-index: 400;
+}
+
+/* Badge Styling */
+.badge {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Styling Halaman Project */
+.project-card {
+    border-radius: 12px;
+    overflow: hidden; /* Memastikan gambar mengikuti lengkungan card */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.project-card:hover {
+    transform: scale(1.05); /* Sedikit membesar saat di-hover */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+.project-card img {
+    height: 200px;
+    object-fit: cover; /* Gambar tidak penyet */
+    transition: filter 0.3s ease;
+}
+
+.project-card:hover img {
+    filter: brightness(80%);
+}
+
+.card-title {
+    color: #212529;
+}
+
+.btn-outline-primary {
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.badge {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Styling Halaman Media */
+.ratio-16x9 {
+    background: #000;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
+
+audio {
+    height: 40px;
+}
+
+/* Efek zoom pada galeri foto */
+.media-hover {
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.media-hover img {
+    transition: transform 0.5s ease;
+}
+
+.media-hover:hover img {
+    transform: scale(1.1);
+}
+
+/* Icon PDF dan Button */
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+    transition: background 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+}
+
+/* Pricing Card */
+.pricing-card {
+    transition: all 0.3s ease;
+    border-top: 5px solid #0d6efd !important;
+}
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Info Timeline */
+.info-timeline {
+    border-left: 2px solid #dee2e6;
+    padding-left: 30px;
+    position: relative;
+}
+.info-item {
+    position: relative;
+    padding-bottom: 30px;
+}
+.info-item::before {
+    content: '';
+    position: absolute;
+    left: -39px;
+    top: 0;
+    width: 16px;
+    height: 16px;
+    background: #0d6efd;
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
+.year {
+    font-weight: bold;
+    color: #0d6efd;
+    font-size: 0.9rem;
+}
+
+/* Accordion Styling */
+.accordion-button:not(.collapsed) {
+    background-color: #f8f9fa;
+    color: #0d6efd;
+}
